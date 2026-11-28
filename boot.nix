@@ -1,5 +1,6 @@
 { config, lib, pkgs, ... }:
 {
+  # System configuration
   boot = {
     kernelPackages = pkgs.linuxPackages_6_18;
     blacklistedKernelModules = [ "nouveau" ];
@@ -27,6 +28,7 @@
     };
   };
 
+  # Hardware configuration
   hardware = {
     graphics.enable = true;
     nvidia = {
@@ -39,6 +41,10 @@
 
     nvidia-container-toolkit.enable = true;
   };
-
-  virtualisation.docker.daemon.settings.features.cdi = true;
+  
+  # Hardware virtualisation
+  virtualisation = {
+    libvirtd.enable = true;
+    docker.daemon.settings.features.cdi = true;
+  }; 
 }

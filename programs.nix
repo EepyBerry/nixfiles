@@ -2,6 +2,9 @@
 
 {
   programs = {    
+    # Virt-manager
+    virt-manager.enable = true;
+    
     # SSH agent
     ssh.startAgent = true;
     

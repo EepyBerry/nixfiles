@@ -3,6 +3,6 @@
   users.users.eepyberry = {
     isNormalUser = true;
     createHome = true;
-    extraGroups = [ "networkmanager" "wheel" "docker" ];
+    extraGroups = [ "networkmanager" "wheel" "docker" "libvirtd" ];
   };
 }
