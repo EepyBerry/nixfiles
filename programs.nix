@@ -8,6 +8,10 @@
     # SSH agent
     ssh.startAgent = true;
     
+    # Shell
+    zsh.enable = true;
+    starship.enable = true;
+    
     # Browser-specific programs
     firefox.enable = true;
     

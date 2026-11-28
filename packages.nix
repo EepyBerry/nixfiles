@@ -38,6 +38,10 @@ let
     vlc
     easyeffects
   ];
+  
+  fonts = with pkgs; [
+    nerd-fonts.jetbrains-mono
+  ];
 
   utils = with pkgs; [
     nvtopPackages.nvidia
@@ -46,9 +50,11 @@ let
     wl-clipboard
     pciutils
     tree
+    hyfetch
     fastfetch
     nano
     highlight
+    starship
   ];
 in
 {
@@ -58,5 +64,6 @@ in
   ++ graphics
   ++ software
   ++ multimedia
+  ++ fonts
   ++ utils;
 }
