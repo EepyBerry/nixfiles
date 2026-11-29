@@ -30,7 +30,8 @@ let
   ];
 
   software = with pkgs; [
-    protonup-qt
+    protonplus
+    prismlauncher
   ];
 
   multimedia = with pkgs; [
