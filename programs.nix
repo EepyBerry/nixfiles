@@ -12,6 +12,7 @@
     # Shell
     zsh.enable = true;
     starship.enable = true;
+    direnv.enable = true;
     
     # Browser-specific programs
     firefox.enable = true;
