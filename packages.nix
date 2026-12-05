@@ -16,8 +16,13 @@ let
     kdePackages.partitionmanager # Disk and partition management
   ];
 
+  security = with pkgs; [
+    gnupg
+  ];
+
   dev = with pkgs; [
     jetbrains-toolbox
+    devenv
     git
     wget
   ];
@@ -61,6 +66,7 @@ in
 {
   environment.systemPackages = with pkgs; []
   ++ kde6
+  ++ security
   ++ dev
   ++ graphics
   ++ software

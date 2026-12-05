@@ -5,9 +5,10 @@
     # Virt-manager
     virt-manager.enable = true;
     
-    # SSH agent
+    # SSH/GPG agents
     ssh.startAgent = true;
-    
+    gnupg.agent.enable = true;
+
     # Shell
     zsh.enable = true;
     starship.enable = true;
