@@ -5,6 +5,9 @@
     # Virt-manager
     virt-manager.enable = true;
     
+    # Binaries
+    nix-ld.enable = true;
+       
     # SSH/GPG agents
     ssh.startAgent = true;
     gnupg.agent.enable = true;
