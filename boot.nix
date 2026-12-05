@@ -46,6 +46,7 @@
   virtualisation = {
     libvirtd.enable = true;
     libvirtd.qemu.vhostUserPackages = with pkgs; [ virtiofsd ];
+    docker.enable = true;
     docker.daemon.settings.features.cdi = true;
   }; 
 }
