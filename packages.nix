@@ -38,6 +38,7 @@ let
   software = with pkgs; [
     protonplus
     prismlauncher
+    filezilla
   ];
 
   multimedia = with pkgs; [
