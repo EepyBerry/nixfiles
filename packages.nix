@@ -32,6 +32,7 @@ let
     aseprite
     drawio
     krita
+    pinta
   ];
 
   software = with pkgs; [
