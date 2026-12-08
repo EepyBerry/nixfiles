@@ -58,9 +58,10 @@ let
     wl-clipboard
     pciutils
     tree
+    nano
+    pigz
     hyfetch
     fastfetch
-    nano
     highlight
     starship
   ];
